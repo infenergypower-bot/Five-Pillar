@@ -1,0 +1,2 @@
+# Enterprise teaching school V2
+Nine platform tracks (seven stages each) plus ten interconnected Microsoft 365 service stages. Original cloud-joined Windows school retained. Configuration fields, per-stage instruction, review, derived access/records and offline Graph/PowerShell limited query model. This is simplified educational state replay; not exact portal UI, full command interpreter, real tenant or all real-world cases. QA pending. No paid resources.
